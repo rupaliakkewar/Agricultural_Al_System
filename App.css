@@ -1,0 +1,49 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f1f5f2;
+}
+
+.header {
+  background: #176b3a;
+  color: white;
+  padding: 25px;
+  text-align: center;
+}
+
+.header h1 {
+  margin-bottom: 10px;
+}
+
+.dashboard {
+  padding: 30px;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+  color: #176b3a;
+}
+
+.status-card,
+.info-card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #00000015;
+}
+
+.status-card p {
+  margin-top: 12px;
+  color: green;
+}
+
+.info-card pre {
+  margin-top: 15px;
+  white-space: pre-wrap;
+}
